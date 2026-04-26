@@ -160,7 +160,7 @@ Scope: Azure/<repo>   (module: <avm/res|ptn/path> - Bicep only)
 Mode: <quick|deep>
 Owner alias: <OWNER_ALIAS>
 
-Run Sections 2-6 of the playbook at segraef/Scripts/.github/agents/avm-owner-triage-agent.md
+Run Sections 2-6 of the playbook at agents/azure-verified-modules-owner-triage.agent.md
 for this module only. Do NOT run Section 7 or 8 - return your findings only.
 
 Output: write /tmp/triage-<OWNER_ALIAS>/workers/<repo>.json with:
