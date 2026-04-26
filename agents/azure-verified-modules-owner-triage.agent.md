@@ -331,8 +331,8 @@ For each issue in the module, compute a **code surface fingerprint** before decl
 
 1. **File overlap.** What files would the fix plausibly touch? Infer from the issue body (resource names, variable names, module inputs mentioned) and grep the repo for those symbols:
    ```bash
-   gh repo clone Azure/<repo> /tmp/triage-<repo> -- --depth=1
-   cd /tmp/triage-<repo>
+   gh repo clone Azure/<repo> /tmp/triage-<owner>/repos/<repo> -- --depth=1
+   cd /tmp/triage-<owner>/repos/<repo>
    grep -rln "<symbol>" --include="*.tf" --include="*.bicep" --include="*.md"
    ```
 2. **Symbol overlap.** Same variable, resource block, or module input across issues? A matching symbol in two issues is a hard signal they must be coordinated, regardless of what the threads say.
