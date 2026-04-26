@@ -115,7 +115,7 @@ Capture the result as a table the user can confirm before moving to Section 2:
 
 ## Section 1.5 - Parallelization (fleet / subagents)
 
-A triage run is embarrassingly parallel: each module's issues can be harvested, deep-read, and dependency-analysed independently (Section 5 is explicitly **intra-module only**, so no cross-module coordination is needed until the final merge into the report). For owners with 5+ modules, running serially wastes wall-clock time - especially in `deep` mode where every module is cloned and greppped.
+A triage run is embarrassingly parallel: each module's issues can be harvested, deep-read, and dependency-analysed independently (Section 5 is explicitly **intra-module only**, so no cross-module coordination is needed until the final merge into the report). For owners with 5+ modules, running serially wastes wall-clock time - especially in `deep` mode where every module is cloned and grepped.
 
 ### Fan-out model
 
