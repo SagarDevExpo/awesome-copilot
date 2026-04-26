@@ -447,6 +447,9 @@ function generateSkillsData(gitDates) {
         skillFile: skillFilePath,
         files: files,
         lastUpdated: gitDates.get(skillFilePath) || null,
+        searchText: `${folder} ${metadata.name} ${relativePath} ${
+          metadata.description
+        } ${category}`.toLowerCase(),
       });
     }
   }
@@ -746,7 +749,7 @@ function generateSearchIndex(
       description: skill.description,
       path: skill.skillFile,
       lastUpdated: skill.lastUpdated,
-      searchText: `${skill.title} ${skill.description}`.toLowerCase(),
+      searchText: skill.searchText,
     });
   }
 
