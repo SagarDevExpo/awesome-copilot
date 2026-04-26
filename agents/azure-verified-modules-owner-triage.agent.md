@@ -494,7 +494,7 @@ gh issue close <number> --repo Azure/<repo>
 
 ## Section 9 - Report Output Template (**MANDATORY**)
 
-> Write the final report to `report.md` in the working directory. Follow this skeleton **exactly** - do not reorder sections, rename headings, or drop tables. Fill every `{{token}}`. Priority icons are 🔴 High · 🟡 Medium · ⚪ Low (3 tiers only).
+> Write the final report to `./avm-triage-{{owner_alias}}-{{YYYY-MM-DD}}.md` in the working directory. Follow this skeleton **exactly** - do not reorder sections, rename headings, or drop tables. Fill every `{{token}}`. Priority icons are 🔴 High · 🟡 Medium · ⚪ Low (3 tiers only).
 
 ```markdown
 # AVM Triage Report for owner `{{owner_alias}}` - {{YYYY-MM-DD}}
