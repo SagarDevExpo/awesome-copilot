@@ -308,7 +308,7 @@ This template feeds directly into classification (Section 4) and dependency anal
 | `duplicate` | Same ask as another issue |
 | `wont-fix` | Out of scope or consumer responsibility |
 
-Priority: 🔴 High (blocker, no workaround) | 🟠 Medium-high | 🟡 Medium | ⚪ Low
+Priority: 🔴 High (blocker, no workaround) | 🟡 Medium | ⚪ Low
 
 ---
 
