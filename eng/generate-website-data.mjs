@@ -430,6 +430,15 @@ function generateSkillsData(gitDates) {
 
       // Get last updated from SKILL.md file
       const skillFilePath = `${relativePath}/SKILL.md`;
+      const searchText = [
+        folder,
+        metadata.name,
+        relativePath,
+        metadata.description,
+        category,
+      ]
+        .join(" ")
+        .toLowerCase();
 
       skills.push({
         id: folder,
@@ -447,6 +456,7 @@ function generateSkillsData(gitDates) {
         skillFile: skillFilePath,
         files: files,
         lastUpdated: gitDates.get(skillFilePath) || null,
+        searchText,
       });
     }
   }
@@ -746,7 +756,7 @@ function generateSearchIndex(
       description: skill.description,
       path: skill.skillFile,
       lastUpdated: skill.lastUpdated,
-      searchText: `${skill.title} ${skill.description}`.toLowerCase(),
+      searchText: skill.searchText,
     });
   }
 
