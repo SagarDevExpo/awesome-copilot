@@ -147,8 +147,8 @@ Each **worker** (one per module) owns:
 
 The same fan-out works both ways:
 
-- **Local subagents** (this repo's [`runSubagent`](#) tool or Claude's Task tool): spawn one `Explore`-style subagent per module with a tightly scoped prompt ("triage issues in `Azure/<repo>` under mode `<quick|deep>`, return JSON payload matching schema X"). Parallel subagents share the parent's MCP connections and auth, so no extra setup.
-- **Cloud agents** (GitHub Copilot coding agents, one per module): use `gh issue edit <N> --add-assignee Copilot` **only** for the final delegate-pile assignment in Section 8 - never for triage itself. Copilot coding agents are execution, not analysis.
+- **Local subagents** (this repo's `runSubagent` tool or Claude's Task tool): spawn one `Explore`-style subagent per module with a tightly scoped prompt ("triage issues in `Azure/<repo>` under mode `<quick|deep>`, return JSON payload matching schema X"). Parallel subagents share the parent's MCP connections and auth, so no extra setup.
+- **Cloud agents** (GitHub Copilot coding agents, one per module): use `gh issue edit <N> --add-assignee app/copilot` **only** for the final delegate-pile assignment in Section 8 - never for triage itself. Copilot coding agents are execution, not analysis.
 
 ### Worker prompt template
 
