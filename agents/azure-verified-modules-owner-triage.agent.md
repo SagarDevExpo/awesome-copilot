@@ -474,7 +474,7 @@ Rules:
 - Only list issues whose Action is exactly `Copilot-ready` (not `Copilot-ready (after #X)` - those are still blocked).
 - If any of the shortlisted issues are already assigned to Copilot, call that out in the same prompt so the owner doesn't redundantly approve.
 - Do not include this prompt text inside the report markdown. It belongs in the chat response that follows the write.
-- Any grouping comments (e.g. "closing #58 into #56") mentioned in the Combined Action Plan must be surfaced for approval **before** the `gh issue edit --add-assignee Copilot` batch runs; post the grouping comments first, then assign.
+- Any grouping comments (e.g. "closing #58 into #56") mentioned in the Combined Action Plan must be surfaced for approval **before** the `gh issue edit --add-assignee app/copilot` batch runs; post the grouping comments first, then assign.
 - Exit cleanly on `hold`. On `all` or a subset list, proceed to Section 8.
 
 ---
